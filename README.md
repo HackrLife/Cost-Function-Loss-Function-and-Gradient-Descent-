@@ -2,7 +2,7 @@
 A python notebook to calculte the basics of how AI systems learn using cost functions, loss functions and gradient descent
 # Understanding Loss, Cost & Gradient Descent — A Beginner-Friendly Python Notebook
 
-## 📌 Overview
+## Overview
 This project contains a beginner-friendly notebook that explains:
 
 - Loss function  
@@ -13,7 +13,7 @@ This project contains a beginner-friendly notebook that explains:
 
 Everything is explained for non-math beginners using intuition, visuals, and clean code.
 
-## 🎯 Learning Objectives
+## Learning Objectives
 By the end, learners understand:
 
 - Prediction function: $\hat{y} = wx + b$  
@@ -26,7 +26,7 @@ By the end, learners understand:
 - Part 2: Practice section  
 - Includes dummy dataset and visualizations  
 
-## 🧠 Key Formulas
+## Key Formulas
 
 ### Loss (single example)
 $$
@@ -51,7 +51,7 @@ $$
 $$w := w - \alpha\frac{\partial J}{\partial w}$$  
 $$b := b - \alpha\frac{\partial J}{\partial b}$$
 
-## 🧪 Practice Section
+##  Practice Section
 Includes:
 
 - Implementing cost function  
@@ -59,9 +59,11 @@ Includes:
 - Implementing gradient descent  
 - Training on custom data  
 
-## ▶️ Running the Notebook
+## Running the Notebook
 Open in **Google Colab** or any Jupyter environment.
 
-## 📬 Contact
+## Contact
+@hackrlife: X
+dev@hackrlife.com
 Open for collaboration, teaching use, and extensions.
 
